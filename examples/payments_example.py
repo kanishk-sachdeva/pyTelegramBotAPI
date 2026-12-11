@@ -1,7 +1,7 @@
 import telebot
 from telebot.types import LabeledPrice, ShippingOption
 
-token = '1234567890:AAAABBBBCCCCDDDDeeeeFFFFgggGHHHH'
+token = 'YOUR_BOT_TOKEN'
 provider_token = '1234567890:TEST:AAAABBBBCCCCDDDD'  # @BotFather -> Bot Settings -> Payments
 bot = telebot.TeleBot(token)
 
