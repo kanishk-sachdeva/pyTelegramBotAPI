@@ -1,5 +1,8 @@
-py==1.4.29
-pytest==3.0.2
-requests==2.20.0
-six==1.9.0
-wheel==0.24.0
+pytest==9.2.0
+pytest-cov==7.1.0
+requests==2.34.2
+six==1.17.0
+urllib3==2.8.0
+certifi==2026.11.20
+idna==3.15
+wheel==0.48.0
